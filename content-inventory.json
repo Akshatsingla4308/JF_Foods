@@ -1,0 +1,328 @@
+{
+  "audited": "2026-11-26",
+  "source": "https://www.jadlifoods.com/",
+  "items": [
+    {
+      "source": "/Totapuri-Mango-Concentrate.php",
+      "issue": "Acidity is printed as 0.8 Min. – 0.10; the Additives row contains a Bostwick viscosity value. These ambiguous fields are omitted pending confirmation."
+    },
+    {
+      "source": "/Tamarind-Concentrate.php",
+      "issue": "Narrative and table give inconsistent pH values, and acidity notation is ambiguous. These fields are omitted pending a current technical sheet."
+    },
+    {
+      "source": "/Neelam%20Mango%20Concentrate.php",
+      "issue": "Flavour row incorrectly repeats a sieve specification; omitted."
+    },
+    {
+      "source": "/Sindhura-Mango-Puree.php",
+      "issue": "Taste row refers to Neelam rather than Sindhura; omitted."
+    },
+    {
+      "source": "/Totapuri-Mango-Pulp.php",
+      "issue": "Product page lists minimum 14 Brix; 2025 news lists minimum 16 Brix. Product page values retained, with current batch confirmation required."
+    },
+    {
+      "source": "/certification.php",
+      "issue": "Original certificate scans retained as published documents. Their current validity and product/facility scope have not been independently verified."
+    },
+    {
+      "source": "/about-jadlifoods.php",
+      "issue": "Older numerical claims (22 years, 450 customers, approximately 1000 farmers) conflict with newer news counts. Avoided presenting these as current statistics."
+    }
+  ],
+  "routes": [
+    {
+      "source": "https://www.jadlifoods.com/Tutti-Fruity.php",
+      "destination": "/products/tutti-frutti"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Hulled-Sesame-Seeds.php",
+      "destination": "/products/sesame-seeds"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Totapuri-Mango-Pulp.php",
+      "destination": "/products/totapuri-mango-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications-Mango.php",
+      "destination": "/products/category/frozen-iqf"
+    },
+    {
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications-Papaya.php",
+      "destination": "/products/red-papaya-pieces"
+    },
+    {
+      "source": "https://www.jadlifoods.com/index.php",
+      "destination": "/"
+    },
+    {
+      "source": "https://www.jadlifoods.com/about-jadlifoods.php",
+      "destination": "/about"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Fruit-Pulp-Concentrates.php",
+      "destination": "/products/category/fruit-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Bakery-Ingredient.php",
+      "destination": "/products/category/bakery"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Processed-Foods-and-Vegetables.php",
+      "destination": "/products/category/processed"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Frozen-Foods.php",
+      "destination": "/frozen-foods"
+    },
+    {
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications.php",
+      "destination": "/products/category/frozen-iqf"
+    },
+    {
+      "source": "https://www.jadlifoods.com/workshop.php",
+      "destination": "/manufacturing"
+    },
+    {
+      "source": "https://www.jadlifoods.com/certification.php",
+      "destination": "/certifications"
+    },
+    {
+      "source": "https://www.jadlifoods.com/news.php",
+      "destination": "/news"
+    },
+    {
+      "source": "https://www.jadlifoods.com/gallery.php",
+      "destination": "/gallery"
+    },
+    {
+      "source": "https://www.jadlifoods.com/contact-us.php",
+      "destination": "/contact"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Alphonso-Mango-Pulp.php",
+      "destination": "/products/alphonso-mango-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Totapuri-Mango-Concentrate.php",
+      "destination": "/products/totapuri-mango-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Neelam%20Mango%20Concentrate.php",
+      "destination": "/products/neelam-mango-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Neelam Mango Concentrate.php",
+      "destination": "/products/neelam-mango-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Sindhura-Mango-Puree.php",
+      "destination": "/products/sindhura-mango-puree"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Guava-Pulp.php",
+      "destination": "/products/guava-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Tomato-Paste.php",
+      "destination": "/products/tomato-paste"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Pineapple-Pulp.php",
+      "destination": "/products/pineapple-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Tamarind-Concentrate.php",
+      "destination": "/products/tamarind-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Lichi-Pulp.php",
+      "destination": "/products/litchi-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Apricot-Pulp.php",
+      "destination": "/products/apricot-pulp"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Banana-Puree.php",
+      "destination": "/products/banana-puree"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Guava-Concentrate.php",
+      "destination": "/products/guava-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Red-Papaya-Puree.php",
+      "destination": "/products/red-papaya-puree"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Red-Papaya-Concentrate.php",
+      "destination": "/products/red-papaya-concentrate"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Fruit-Jams.php",
+      "destination": "/products/fruit-jams"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Pickles-and-Chutney.php",
+      "destination": "/products/pickles-and-chutney"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/mansa"
+    },
+    {
+      "source": "https://www.jadlifoods.com/Canned-Foods.php",
+      "destination": "/products/canned-foods"
+    }
+  ],
+  "products": [
+    {
+      "name": "Alphonso Mango Pulp",
+      "source": "https://www.jadlifoods.com/Alphonso-Mango-Pulp.php",
+      "destination": "/products/alphonso-mango-pulp"
+    },
+    {
+      "name": "Totapuri Mango Concentrate",
+      "source": "https://www.jadlifoods.com/Totapuri-Mango-Concentrate.php",
+      "destination": "/products/totapuri-mango-concentrate"
+    },
+    {
+      "name": "Neelam Mango Concentrate",
+      "source": "https://www.jadlifoods.com/Neelam%20Mango%20Concentrate.php",
+      "destination": "/products/neelam-mango-concentrate"
+    },
+    {
+      "name": "Sindhura Mango Puree",
+      "source": "https://www.jadlifoods.com/Sindhura-Mango-Puree.php",
+      "destination": "/products/sindhura-mango-puree"
+    },
+    {
+      "name": "Tomato Paste",
+      "source": "https://www.jadlifoods.com/Tomato-Paste.php",
+      "destination": "/products/tomato-paste"
+    },
+    {
+      "name": "Guava Pulp",
+      "source": "https://www.jadlifoods.com/Guava-Pulp.php",
+      "destination": "/products/guava-pulp"
+    },
+    {
+      "name": "Pineapple Pulp",
+      "source": "https://www.jadlifoods.com/Pineapple-Pulp.php",
+      "destination": "/products/pineapple-pulp"
+    },
+    {
+      "name": "Tamarind Concentrate",
+      "source": "https://www.jadlifoods.com/Tamarind-Concentrate.php",
+      "destination": "/products/tamarind-concentrate"
+    },
+    {
+      "name": "Litchi Pulp",
+      "source": "https://www.jadlifoods.com/Lichi-Pulp.php",
+      "destination": "/products/litchi-pulp"
+    },
+    {
+      "name": "Apricot Pulp",
+      "source": "https://www.jadlifoods.com/Apricot-Pulp.php",
+      "destination": "/products/apricot-pulp"
+    },
+    {
+      "name": "Banana Puree",
+      "source": "https://www.jadlifoods.com/Banana-Puree.php",
+      "destination": "/products/banana-puree"
+    },
+    {
+      "name": "Guava Concentrate",
+      "source": "https://www.jadlifoods.com/Guava-Concentrate.php",
+      "destination": "/products/guava-concentrate"
+    },
+    {
+      "name": "Red Papaya Puree",
+      "source": "https://www.jadlifoods.com/Red-Papaya-Puree.php",
+      "destination": "/products/red-papaya-puree"
+    },
+    {
+      "name": "Red Papaya Concentrate",
+      "source": "https://www.jadlifoods.com/Red-Papaya-Concentrate.php",
+      "destination": "/products/red-papaya-concentrate"
+    },
+    {
+      "name": "Alphonso Mango Dices",
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications.php",
+      "destination": "/products/alphonso-mango-dices"
+    },
+    {
+      "name": "Totapuri Mango Dices",
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications.php",
+      "destination": "/products/totapuri-mango-dices"
+    },
+    {
+      "name": "Red Papaya Pieces",
+      "source": "https://www.jadlifoods.com/IQF-Product-Specifications.php",
+      "destination": "/products/red-papaya-pieces"
+    },
+    {
+      "name": "Fruit Jams",
+      "source": "https://www.jadlifoods.com/Fruit-Jams.php",
+      "destination": "/products/fruit-jams"
+    },
+    {
+      "name": "Tutti Frutti",
+      "source": "https://www.jadlifoods.com/Tutti-Fruity.php",
+      "destination": "/products/tutti-frutti"
+    },
+    {
+      "name": "Sesame Seeds",
+      "source": "https://www.jadlifoods.com/Hulled-Sesame-Seeds.php",
+      "destination": "/products/sesame-seeds"
+    },
+    {
+      "name": "Pickles & Chutney",
+      "source": "https://www.jadlifoods.com/Pickles-and-Chutney.php",
+      "destination": "/products/pickles-and-chutney"
+    },
+    {
+      "name": "Ketchup",
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/products/ketchup"
+    },
+    {
+      "name": "Sauces",
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/products/sauces"
+    },
+    {
+      "name": "Vinegar",
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/products/vinegar"
+    },
+    {
+      "name": "Squash",
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/products/squash"
+    },
+    {
+      "name": "Syrup",
+      "source": "https://www.jadlifoods.com/Ketchup-Sauces-Vinegar-Squash-and-Syrup.php",
+      "destination": "/products/syrup"
+    },
+    {
+      "name": "Canned Foods",
+      "source": "https://www.jadlifoods.com/Canned-Foods.php",
+      "destination": "/products/canned-foods"
+    },
+    {
+      "name": "Totapuri Mango Pulp",
+      "source": "https://www.jadlifoods.com/Totapuri-Mango-Pulp.php",
+      "destination": "/products/totapuri-mango-pulp"
+    },
+    {
+      "name": "Gajar Murabba",
+      "source": "https://www.jadlifoods.com/index.php",
+      "destination": "/products/gajar-murabba"
+    }
+  ],
+  "imageCount": 129
+}
